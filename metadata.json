@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gemini Welcome Guide for Ridwan",
+  "description": "A beautiful, interactive onboarding application designed specifically for Ridwan to learn how to use Gemini API and master the art of prompting.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
